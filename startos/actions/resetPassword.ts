@@ -71,7 +71,7 @@ export const resetPassword = sdk.Action.withInput(
       effects,
       { imageId: 'home-assistant' },
       sdk.Mounts.of().mountVolume({
-        volumeId: 'config',
+        volume: sdk.volumes.config,
         subpath: null,
         mountpoint: '/config',
         readonly: false,

@@ -9,13 +9,13 @@ export const haSubcontainer = (effects: T.Effects, name: string) =>
     { imageId: 'home-assistant' },
     sdk.Mounts.of()
       .mountVolume({
-        volumeId: 'main',
+        volume: sdk.volumes.main,
         subpath: null,
         mountpoint: '/data',
         readonly: false,
       })
       .mountVolume({
-        volumeId: 'config',
+        volume: sdk.volumes.config,
         subpath: null,
         mountpoint: '/config',
         readonly: false,
