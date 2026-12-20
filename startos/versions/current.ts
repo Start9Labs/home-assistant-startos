@@ -1,13 +1,13 @@
 import { VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '2026.12.2:1',
+  version: '2026.12.3:0',
   releaseNotes: {
-    en_US: 'Maintenance release with no user-visible changes.',
-    es_ES: 'Versión de mantenimiento sin cambios visibles para el usuario.',
-    de_DE: 'Wartungsversion ohne für Nutzer sichtbare Änderungen.',
-    pl_PL: 'Wydanie konserwacyjne bez zmian widocznych dla użytkownika.',
-    fr_FR: 'Version de maintenance sans changement visible pour l’utilisateur.',
+    en_US: `Updated Home Assistant to 2026.12.3, a bug-fix release. It fixes WebRTC camera streams that could drop during setup, keeps automations reloading when one fails, and fixes many integrations, including Shelly, Ring, Plex, Synology DSM, TP-Link and ESPHome. Meteoalarm users should check the full notes for a breaking change. Full release notes: https://github.com/home-assistant/core/releases/tag/2026.12.3`,
+    es_ES: `Actualiza Home Assistant a 2026.12.3, una versión de corrección de errores. Corrige transmisiones de cámara WebRTC que podían cortarse al iniciarse, mantiene la recarga de automatizaciones cuando una falla y soluciona problemas en muchas integraciones, como Shelly, Ring, Plex, Synology DSM, TP-Link y ESPHome. Los usuarios de Meteoalarm deben revisar las notas completas por un cambio incompatible. Notas completas: https://github.com/home-assistant/core/releases/tag/2026.12.3`,
+    de_DE: `Aktualisiert Home Assistant auf 2026.12.3, eine Fehlerbehebungsversion. Sie behebt WebRTC-Kamerastreams, die beim Aufbau abbrechen konnten, lädt Automatisierungen weiter neu, wenn eine fehlschlägt, und behebt Probleme in vielen Integrationen, darunter Shelly, Ring, Plex, Synology DSM, TP-Link und ESPHome. Meteoalarm-Nutzer sollten die vollständigen Hinweise wegen einer inkompatiblen Änderung lesen. Vollständige Versionshinweise: https://github.com/home-assistant/core/releases/tag/2026.12.3`,
+    pl_PL: `Aktualizuje Home Assistant do 2026.12.3, wydania z poprawkami błędów. Naprawia strumienie kamer WebRTC, które mogły zrywać się podczas nawiązywania, zapewnia dalsze przeładowywanie automatyzacji, gdy jedna z nich zawiedzie, i usuwa problemy w wielu integracjach, m.in. Shelly, Ring, Plex, Synology DSM, TP-Link i ESPHome. Użytkownicy Meteoalarm powinni sprawdzić pełne informacje o niekompatybilnej zmianie. Pełne informacje o wydaniu: https://github.com/home-assistant/core/releases/tag/2026.12.3`,
+    fr_FR: `Met à jour Home Assistant vers 2026.12.3, une version corrective. Elle corrige les flux de caméra WebRTC qui pouvaient se couper à l’établissement, poursuit le rechargement des automatisations quand l’une échoue et corrige de nombreuses intégrations, dont Shelly, Ring, Plex, Synology DSM, TP-Link et ESPHome. Les utilisateurs de Meteoalarm doivent consulter les notes complètes pour un changement incompatible. Notes complètes : https://github.com/home-assistant/core/releases/tag/2026.12.3`,
   },
   migrations: {},
 })
